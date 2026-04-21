@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeBrand AI | Marketing Consultant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-content">
+                <h1>LuxeBrand AI</h1>
+                <p>Premium Fragrance & Skincare Strategist</p>
+            </div>
+            <div class="header-actions">
+                <button id="reset-btn" title="Start New Session"><i class="fa-solid fa-rotate-right"></i></button>
+            </div>
+        </header>
+        
+        <main class="chat-container" id="chat-container">
+            <div class="message system">
+                <div class="avatar"><i class="fa-solid fa-crown"></i></div>
+                <div class="message-content">
+                    <h2>Welcome to LuxeBrand AI</h2>
+                    <p>I am your Digital Marketing Strategist specializing in luxury fragrances and skincare. I can help you with:</p>
+                    <ul>
+                        <li><strong>Content Creation:</strong> 30-day calendars, reel scripts, and visual aesthetics.</li>
+                        <li><strong>Sales Strategies:</strong> Flash sales, tiered pricing, and bundles.</li>
+                        <li><strong>Copywriting:</strong> High-converting ad copy and product descriptions.</li>
+                        <li><strong>Brand Identity:</strong> Positioning your products for local (e.g., Faisalabad) or global markets.</li>
+                    </ul>
+                    <p>How can we elevate your brand today?</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="input-container">
+            <div class="input-wrapper">
+                <textarea id="user-input" placeholder="Ask for marketing strategies, content ideas, ad copy..." rows="1"></textarea>
+                <button id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+            <div class="disclaimer">Powered by Groq AI. Crafted for Luxury Brands.</div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
